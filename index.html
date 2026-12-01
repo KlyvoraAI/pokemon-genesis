@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101b2b">
+  <title>Pokémon Genesis</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">G</span><div><strong>POKÉMON GENESIS</strong><small>New adventures begin here</small></div></div>
+      <div class="top-actions"><span class="save-state" id="saveState">NEW GAME</span><button id="saveButton">Save</button></div>
+    </header>
+    <section class="game-frame" aria-label="Game screen">
+      <canvas id="game" width="480" height="320" aria-label="Pokémon Genesis game world"></canvas>
+      <div class="screen-shade"></div>
+      <div id="dialog" class="dialog hidden"><p id="dialogText"></p><button id="dialogNext">Continue ▸</button></div>
+      <div id="menu" class="menu hidden">
+        <h2>GENESIS MENU</h2>
+        <button data-menu="team">Pokémon <span>›</span></button>
+        <button data-menu="bag">Bag <span>›</span></button>
+        <button data-menu="map">Region Map <span>›</span></button>
+        <button data-menu="close">Close <span>×</span></button>
+        <p id="menuInfo">Your journey is just beginning.</p>
+      </div>
+      <div id="toast" class="toast hidden"></div>
+    </section>
+    <section class="controls">
+      <div class="dpad" aria-label="Movement controls">
+        <button data-dir="up" class="up">▲</button><button data-dir="left" class="left">◀</button>
+        <button data-dir="down" class="down">▼</button><button data-dir="right" class="right">▶</button>
+      </div>
+      <div class="control-hint"><strong>Move</strong><span>Arrow keys / WASD</span><strong>Interact</strong><span>Space / Enter</span></div>
+      <div class="action-buttons"><button id="menuButton" class="pill-button">MENU</button><button id="interactButton" class="action-button">A</button></div>
+    </section>
+    <footer><span>ALDERA REGION · BUILD 0.1.0</span><span>Original prototype · Not affiliated with Nintendo or The Pokémon Company</span></footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

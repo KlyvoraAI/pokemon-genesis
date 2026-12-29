@@ -66,7 +66,7 @@ function nearestTarget(){
   const npc=WORLD.npcs.find(n=>n.x===x&&n.y===y);
   if(npc)return npc;
   const sign=WORLD.signs.find(s=>s.x===x&&s.y===y);
-  if(sign)return {text:s=>s.text};
+  if(sign)return {text:sign.text};
   const building=WORLD.buildings.find(b=>x>=b.x&&x<b.x+b.w&&y>=b.y&&y<b.y+b.h);
   if(building)return {text:building.text};
   if(x>=WORLD.exit.x-1&&y===WORLD.exit.y)return {text:["The road to Brookmere continues east.","The next town will be available in a later development build."]};

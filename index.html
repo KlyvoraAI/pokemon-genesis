@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-  <meta name="theme-color" content="#101b2b">
+  <meta name="theme-color" content="#14251d">
   <title>Pokémon Genesis</title>
-  <link rel="stylesheet" href="./src/style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
   <main class="shell">
     <header class="topbar">
-      <div class="brand"><span class="brand-mark">G</span><div><strong>POKÉMON GENESIS</strong><small>New adventures begin here</small></div></div>
+      <div class="brand"><span class="brand-mark">G</span><div><strong>POKÉMON GENESIS</strong><small>Your journey begins in Mossbell Village</small></div></div>
       <div class="top-actions"><span class="save-state" id="saveState">NEW GAME</span><button id="saveButton">Save</button></div>
     </header>
     <section class="game-frame" aria-label="Game screen">
       <canvas id="game" width="480" height="320" aria-label="Pokémon Genesis game world"></canvas>
       <div class="screen-shade"></div>
-      <div id="dialog" class="dialog hidden"><p id="dialogText"></p><button id="dialogNext">Continue ▸</button></div>
+      <div id="dialog" class="dialog hidden" role="dialog" aria-live="polite"><p id="dialogText"></p><button id="dialogNext">Continue ▸</button></div>
       <div id="menu" class="menu hidden">
         <h2>GENESIS MENU</h2>
         <button data-menu="team">Pokémon <span>›</span></button>
@@ -29,14 +29,14 @@
     </section>
     <section class="controls">
       <div class="dpad" aria-label="Movement controls">
-        <button data-dir="up" class="up">▲</button><button data-dir="left" class="left">◀</button>
-        <button data-dir="down" class="down">▼</button><button data-dir="right" class="right">▶</button>
+        <button data-dir="up" class="up" aria-label="Move up">▲</button><button data-dir="left" class="left" aria-label="Move left">◀</button>
+        <button data-dir="down" class="down" aria-label="Move down">▼</button><button data-dir="right" class="right" aria-label="Move right">▶</button>
       </div>
       <div class="control-hint"><strong>Move</strong><span>Arrow keys / WASD</span><strong>Interact</strong><span>Space / Enter</span></div>
-      <div class="action-buttons"><button id="menuButton" class="pill-button">MENU</button><button id="interactButton" class="action-button">A</button></div>
+      <div class="action-buttons"><button id="menuButton" class="pill-button">MENU</button><button id="interactButton" class="action-button" aria-label="Interact">A</button></div>
     </section>
-    <footer><span>ALDERA REGION · BUILD 0.1.0</span><span>Original prototype · Not affiliated with Nintendo or The Pokémon Company</span></footer>
+    <footer><span>ALDERA REGION · MOSSBELL VILLAGE · BUILD 0.2.0</span><span>Original fan-game prototype</span></footer>
   </main>
-  <script type="module" src="./src/main.js"></script>
+  <script type="module" src="./main.js"></script>
 </body>
 </html>
